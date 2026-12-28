@@ -2,21 +2,22 @@
 
 # 👋 Olá, eu sou Karina Almeida
 
+
+## 🌐 Sobre mim
 🎓 Estudante de Engenharia de Software
+
 ⚛️ Desenvolvedora Front-End | React
+
 📚 Sempre dedicada a aprender, evoluir e aprimorar minhas habilidades.
+
 🧠 Explorando IA Generativa e Engenharia de Prompt.
+
 🚀 Transformando conhecimento em código e ideias em realidade.⚡ 
 
 ---
 
 
-## 🌐 Sobre mim
 
-- 🎯 Em busca da minha primeira oportunidade como dev  
-- 💡 Gosto de criar projetos práticos para aprender  
-- 📈 Evoluindo um pouco todos os dias  
-- 📍 Brasil  
 
 
 
