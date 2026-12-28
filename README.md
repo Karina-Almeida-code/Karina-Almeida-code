@@ -24,27 +24,25 @@
 <br>
 
 
-## 💻 Tecnologias
+<h2 align="center">💻 Tecnologias</h2>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" width="95" height="40" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" width="95" height="40" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" width="95" height="40" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" width="95" height="40" alt="React" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mongodb&theme=dark" alt="Tecnologias" />
 </p>
 
 <br>
 
-## 🛠️ Ferramentas
+<h2 align="center">🛠️ Ferramentas</h2>
 
-<p align="left">
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" width="95" height="40" alt="Vercel" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vercel,styledcomponents,vscode,git,figma&theme=dark" alt="Ferramentas" />
+ 
+</p>
 
-  <img src="https://img.shields.io/badge/Styled-DB7093?style=for-the-badge&logo=styled-components&logoColor=white" width="95" height="40" alt="Styled Components" />
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" width="95" height="40" alt="VSCode" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" width="95" height="40" alt="Git" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" width="95" height="40" alt="Figma" />
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white" width="95" height="40" alt="Canva" />
+
+<br>
+
+
 
 
 </p> 
@@ -62,33 +60,36 @@
 
 
 
-## 📫 Contato
+<h2 align="center">📫 Contato</h2>
 
-<div> 
-  <a href="https://github.com/Karina-Almeida-codeO" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-%23000000?style=for-the-badge&logo=github&logoColor=white">
+<p align="center">
+  <a href="https://github.com/Karina-Almeida-codeO">
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" />
   </a>
-  
+
   <a href="mailto:karinaalmeidacontato9@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/karina-almeidah31" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" height="48" alt="Email" />
   </a>
 
-  <a href="https://SEU-PORTFOLIO.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfólio-%2300C853?style=for-the-badge&logo=vercel&logoColor=white">
+  <a href="https://www.linkedin.com/in/karina-almeidah31">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" height="48" alt="LinkedIn" />
   </a>
-</div>
 
-
-### 🎈 Interesses
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Estudando-React-blue?style=for-the-badge" width="95" height="40" alt="Estudando" />
-  <img src="https://img.shields.io/badge/Café-☕-black?style=for-the-badge" width="95" height="40" alt="Café" />
-  <img src="https://img.shields.io/badge/Música-🎵-purple?style=for-the-badge" width="95" height="40" alt="Música" />
+  <a href="https://SEU-PORTFOLIO.com">
+    <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="Portfólio" />
+  </a>
 </p>
+
+<br>
+
+<h2 align="center">🎈 Interesses</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="Estudando React" />
+  <img src="https://img.icons8.com/color/48/coffee-to-go.png" width="48" height="48" alt="Café" />
+  <img src="https://img.icons8.com/color/48/musical-notes.png" width="48" height="48" alt="Música" />
+</p>
+
 
 ---
 
