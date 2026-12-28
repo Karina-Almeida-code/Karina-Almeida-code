@@ -1,6 +1,13 @@
 
+<div align="center">
 
-# 👋 Olá, eu sou Karina Almeida
+<img width="1532" height="298" alt="Designer (1)000" src="https://github.com/user-attachments/assets/5a78cc79-37ff-48f0-93c1-6d8d4c3779a3" />
+"
+
+
+</div>
+
+# 💜Olá Me Chamo Karina
 
 
 ## 🌐 Sobre mim
@@ -12,7 +19,9 @@
 
 🧠 Explorando IA Generativa e Engenharia de Prompt.
 
-🚀 Transformando conhecimento em código e ideias em realidade.⚡ 
+🚀 Transformando conhecimento em código e ideias em realidade.
+
+⚡ Harry Potter fan, forever enchanted! 💜
 
 ---
 
@@ -82,17 +91,25 @@
 
 <br>
 
-<h2 align="center">🎈 Interesses</h2>
+<h2 align="center">🌱 Interesses</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="Estudando React" />
-  <img src="https://img.icons8.com/color/48/coffee-to-go.png" width="48" height="48" alt="Café" />
+  <img src="https://img.icons8.com/color/48/coffee-to-go.png" width="48" height="48" alt="Café" />&nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/books.png" width="48" height="48" alt="Estudos" />&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/48/musical-notes.png" width="48" height="48" alt="Música" />
 </p>
 
-
 ---
 
+<div align="center">
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=32&duration=3000&pause=1200&color=FFD700&background=0D0618&center=true&vCenter=true&width=1000&height=120&lines=Code+is+my+kind+of+magic+%E2%9C%A8;A+little+magic+in+every+line+of+code+%F0%9F%AA%84;Welcome+to+my+magical+GitHub+%E2%9A%A1"
+    width="100%"
+    alt="Magical typing animation"
+  />
+
+</div>
 
 # ✨ Frase
 
